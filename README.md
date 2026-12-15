@@ -71,6 +71,8 @@ AI-ML-JOURNEY/
 │       │   ├── LOGISTIC_REGRESSION_01.ipynb
 │       │   └── LOGISTIC_REGRESSION_02.ipynb
 │       │
+│       ├── DECISION_TREE_CLASSIFIER.ipynb
+│       ├── DECISION_TREE_REGRESSOR.ipynb
 │       ├── KNN.ipynb
 │       ├── LASSO_REGRESSION.ipynb
 │       ├── LINEAR_REGRESSION.ipynb
