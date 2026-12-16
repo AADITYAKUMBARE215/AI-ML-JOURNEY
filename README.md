@@ -77,7 +77,8 @@ AI-ML-JOURNEY/
 │       ├── LASSO_REGRESSION.ipynb
 │       ├── LINEAR_REGRESSION.ipynb
 │       ├── LOGISTIC_REGRESSION.ipynb
-│       └── NAIVE_BAYES.ipynb
+│       ├── NAIVE_BAYES.ipynb
+│       └── SVC.ipynb
 │
 ├── .gitattributes
 ├── .gitignore
