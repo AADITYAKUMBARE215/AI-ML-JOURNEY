@@ -78,7 +78,8 @@ AI-ML-JOURNEY/
 │       ├── LINEAR_REGRESSION.ipynb
 │       ├── LOGISTIC_REGRESSION.ipynb
 │       ├── NAIVE_BAYES.ipynb
-│       └── SVC.ipynb
+│       ├── SVC.ipynb
+│       └── SVR.ipynb
 │
 ├── .gitattributes
 ├── .gitignore
