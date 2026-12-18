@@ -82,7 +82,8 @@ AI-ML-JOURNEY/
 │       ├── NAIVE_BAYES.ipynb
 │       ├── RANDOM_FOREST.ipynb
 │       ├── SVC.ipynb
-│       └── SVR.ipynb
+│       ├── SVR.ipynb
+│       └── XGBOOST.ipynb
 │
 ├── .gitattributes
 ├── .gitignore
