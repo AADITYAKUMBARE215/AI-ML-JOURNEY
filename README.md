@@ -73,6 +73,7 @@ AI-ML-JOURNEY/
 │       │
 │       ├── DECISION_TREE_CLASSIFIER.ipynb
 │       ├── DECISION_TREE_REGRESSOR.ipynb
+│       ├── GRADIENT_BOOSTING.ipynb
 │       ├── KNN.ipynb
 │       ├── LASSO_REGRESSION.ipynb
 │       ├── LINEAR_REGRESSION.ipynb
