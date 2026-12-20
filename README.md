@@ -74,6 +74,7 @@ AI-ML-JOURNEY/
 │       ├── ADABOOST.ipynb
 │       ├── DECISION_TREE_CLASSIFIER.ipynb
 │       ├── DECISION_TREE_REGRESSOR.ipynb
+│       ├── ENSEMBLE_HETEROGENOUS.ipynb
 │       ├── GRADIENT_BOOSTING.ipynb
 │       ├── KNN.ipynb
 │       ├── LASSO_REGRESSION.ipynb
