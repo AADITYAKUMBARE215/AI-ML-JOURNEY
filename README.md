@@ -60,31 +60,36 @@ AI-ML-JOURNEY/
 ├── GENERATIVE AI/
 │
 ├── MACHINE LEARNING/
-│   └── SUPERVISED ML/
-│       ├── DATASETS/
-│       │   ├── heart.csv
-│       │   └── insurance.csv
-│       │
-│       ├── SCRATCH IMPLEMENTATION/
-│       │   ├── LINEAR_REGRESSION_01.ipynb
-│       │   ├── LINEAR_REGRESSION_02.ipynb
-│       │   ├── LOGISTIC_REGRESSION_01.ipynb
-│       │   └── LOGISTIC_REGRESSION_02.ipynb
-│       │
-│       ├── ADABOOST.ipynb
-│       ├── DECISION_TREE_CLASSIFIER.ipynb
-│       ├── DECISION_TREE_REGRESSOR.ipynb
-│       ├── ENSEMBLE_HETEROGENOUS.ipynb
-│       ├── GRADIENT_BOOSTING.ipynb
-│       ├── KNN.ipynb
-│       ├── LASSO_REGRESSION.ipynb
-│       ├── LINEAR_REGRESSION.ipynb
-│       ├── LOGISTIC_REGRESSION.ipynb
-│       ├── NAIVE_BAYES.ipynb
-│       ├── RANDOM_FOREST.ipynb
-│       ├── SVC.ipynb
-│       ├── SVR.ipynb
-│       └── XGBOOST.ipynb
+│   │
+│   ├── SUPERVISED ML/
+│   │   ├── DATASETS/
+│   │   │   ├── heart.csv
+│   │   │   └── insurance.csv
+│   │   │
+│   │   ├── SCRATCH IMPLEMENTATION/
+│   │   │   ├── LINEAR_REGRESSION_01.ipynb
+│   │   │   ├── LINEAR_REGRESSION_02.ipynb
+│   │   │   ├── LOGISTIC_REGRESSION_01.ipynb
+│   │   │   └── LOGISTIC_REGRESSION_02.ipynb
+│   │   │
+│   │   ├── ADABOOST.ipynb
+│   │   ├── DECISION_TREE_CLASSIFIER.ipynb
+│   │   ├── DECISION_TREE_REGRESSOR.ipynb
+│   │   ├── ENSEMBLE_HETEROGENOUS.ipynb
+│   │   ├── GRADIENT_BOOSTING.ipynb
+│   │   ├── KNN.ipynb
+│   │   ├── LASSO_REGRESSION.ipynb
+│   │   ├── LINEAR_REGRESSION.ipynb
+│   │   ├── LOGISTIC_REGRESSION.ipynb
+│   │   ├── NAIVE_BAYES.ipynb
+│   │   ├── RANDOM_FOREST.ipynb
+│   │   ├── SVC.ipynb
+│   │   ├── SVR.ipynb
+│   │   └── XGBOOST.ipynb
+│   │
+│   └── UNSUPERVISED ML/
+│       ├── KMEANS.ipynb
+│       └── KMEANS_IRIS_DATASET.ipynb
 │
 ├── .gitattributes
 ├── .gitignore

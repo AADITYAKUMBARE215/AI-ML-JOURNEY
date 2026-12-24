@@ -1,71 +1,29 @@
-# ================================
-# Python
-# ================================
-__pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-
-# ================================
 # Jupyter Notebook
-# ================================
 .ipynb_checkpoints/
 
-# ================================
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
 # Virtual Environments
-# ================================
-venv/
 .venv/
+venv/
 env/
 ENV/
 
-# ================================
-# Environment Variables / Secrets
-# ================================
-.env
-.env.*
-!.env.example
-
-# ================================
 # IDE / Editor
-# ================================
 .vscode/
 .idea/
 
-# ================================
-# OS Generated Files
-# ================================
+# OS generated files
 .DS_Store
 Thumbs.db
-desktop.ini
 
-# ================================
-# Python Packaging
-# ================================
-*.egg-info/
-dist/
-build/
+# Python environment files
+.python-version
 
-# ================================
-# Logs
-# ================================
-*.log
-
-# ================================
-# ML Model Files
-# ================================
-*.pkl
-*.pickle
-*.joblib
-*.h5
-*.hdf5
-*.pt
-*.pth
-*.onnx
-
-# ================================
-# Cache / Temporary Files
-# ================================
-.cache/
-tmp/
-temp/
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
