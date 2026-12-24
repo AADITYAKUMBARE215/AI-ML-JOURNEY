@@ -88,8 +88,15 @@ AI-ML-JOURNEY/
 │   │   └── XGBOOST.ipynb
 │   │
 │   └── UNSUPERVISED ML/
-│       ├── KMEANS.ipynb
-│       └── KMEANS_IRIS_DATASET.ipynb
+│       │
+│       ├── CLUSTERING/
+│       │   ├── HIERARCHICAL_CLUSTERING.ipynb
+│       │   ├── KMEANS.ipynb
+│       │   └── KMEANS_IRIS_DATASET.ipynb
+│       │
+│       ├── DIMENSIONALITY REDUCTION/
+│       │
+│       └── ANOMALY DETECTION/
 │
 ├── .gitattributes
 ├── .gitignore
