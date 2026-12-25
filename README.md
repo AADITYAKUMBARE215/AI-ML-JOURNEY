@@ -96,6 +96,7 @@ AI-ML-JOURNEY/
 │       │   └── KMEANS_IRIS_DATASET.ipynb
 │       │
 │       ├── DIMENSIONALITY REDUCTION/
+│       │   └── PCA.ipynb
 │       │
 │       └── ANOMALY DETECTION/
 │
