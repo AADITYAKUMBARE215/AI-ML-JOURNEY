@@ -89,8 +89,10 @@ AI-ML-JOURNEY/
 │   │
 │   └── UNSUPERVISED ML/
 │       │
+│       ├── DATASETS/
+│       │   └── thyroid_dataset.csv
+│       │
 │       ├── CLUSTERING/
-│       │   ├── DBSCAN.ipynb
 │       │   ├── HIERARCHICAL_CLUSTERING.ipynb
 │       │   ├── KMEANS.ipynb
 │       │   └── KMEANS_IRIS_DATASET.ipynb
@@ -99,7 +101,8 @@ AI-ML-JOURNEY/
 │       │   └── PCA.ipynb
 │       │
 │       └── ANOMALY DETECTION/
-│           └── DBSCAN.ipynb
+│           ├── DBSCAN.ipynb
+│           └── ISOLATION_FOREST.ipynb
 │
 ├── .gitattributes
 ├── .gitignore
