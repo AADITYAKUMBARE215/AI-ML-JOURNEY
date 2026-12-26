@@ -102,7 +102,8 @@ AI-ML-JOURNEY/
 │       │
 │       └── ANOMALY DETECTION/
 │           ├── DBSCAN.ipynb
-│           └── ISOLATION_FOREST.ipynb
+│           ├── ISOLATION_FOREST.ipynb
+│           └── LOF.ipynb
 │
 ├── .gitattributes
 ├── .gitignore
