@@ -99,6 +99,7 @@ AI-ML-JOURNEY/
 │       │   └── PCA.ipynb
 │       │
 │       └── ANOMALY DETECTION/
+│           └── DBSCAN.ipynb
 │
 ├── .gitattributes
 ├── .gitignore
