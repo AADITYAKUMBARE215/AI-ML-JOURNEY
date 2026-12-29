@@ -51,9 +51,10 @@ AI-ML-JOURNEY/
 │   │   └── powerplant_data.csv
 │   │
 │   └── PYTORCH/
-│       ├── NEURON.ipynb
+│       ├── ANN_CLASSIFICATION.ipynb
 │       ├── ANN_REGRESSION.ipynb
-│       └── BEST_MODEL_ANN_REGRESSION.pt
+│       ├── BEST_MODEL_ANN_REGRESSION.pt
+│       └── NEURON.ipynb
 │
 ├── FOUNDATION/
 │   └── SQL/
