@@ -45,8 +45,15 @@ AI-ML-JOURNEY/
 │       └── seaborn_tutorial.ipynb
 │
 ├── DEEP LEARNING/
+│   │
+│   ├── DATASETS/
+│   │   ├── DateFruit_Dataset.csv
+│   │   └── powerplant_data.csv
+│   │
 │   └── PYTORCH/
-│       └── NEURON.ipynb
+│       ├── NEURON.ipynb
+│       ├── ANN_REGRESSION.ipynb
+│       └── BEST_MODEL_ANN_REGRESSION.pt
 │
 ├── FOUNDATION/
 │   └── SQL/
