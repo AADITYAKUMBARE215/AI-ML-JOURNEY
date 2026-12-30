@@ -27,3 +27,9 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+
+# Large datasets
+*.tar.gz
+
+# CIFAR-10 dataset
+DEEP LEARNING/DATASETS/CIFAR10_DATA/

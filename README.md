@@ -46,14 +46,29 @@ AI-ML-JOURNEY/
 │
 ├── DEEP LEARNING/
 │   │
+│   ├── ANN/
+│   │   ├── ANN_CLASSIFICATION.ipynb
+│   │   ├── ANN_REGRESSION.ipynb
+│   │   └── BEST_MODEL_ANN_REGRESSION.pt
+│   │
+│   ├── CNN/
+│   │   └── CNN_FOR_CIFAR10.ipynb
+│   │
 │   ├── DATASETS/
 │   │   ├── DateFruit_Dataset.csv
-│   │   └── powerplant_data.csv
+│   │   ├── powerplant_data.csv
+│   │   └── CIFAR10_DATA/
+│   │       └── cifar-10-batches-py/
+│   │           ├── batches.meta
+│   │           ├── data_batch_1
+│   │           ├── data_batch_2
+│   │           ├── data_batch_3
+│   │           ├── data_batch_4
+│   │           ├── data_batch_5
+│   │           ├── readme.html
+│   │           └── test_batch
 │   │
 │   └── PYTORCH/
-│       ├── ANN_CLASSIFICATION.ipynb
-│       ├── ANN_REGRESSION.ipynb
-│       ├── BEST_MODEL_ANN_REGRESSION.pt
 │       └── NEURON.ipynb
 │
 ├── FOUNDATION/
@@ -79,8 +94,7 @@ AI-ML-JOURNEY/
 │   │   ├── SCRATCH IMPLEMENTATION/
 │   │   │   ├── LINEAR_REGRESSION_01.ipynb
 │   │   │   ├── LINEAR_REGRESSION_02.ipynb
-│   │   │   ├── LOGISTIC_REGRESSION_01.ipynb
-│   │   │   └── LOGISTIC_REGRESSION_02.ipynb
+│   │   │   └── LOGISTIC_REGRESSION_01.ipynb
 │   │   │
 │   │   ├── ADABOOST.ipynb
 │   │   ├── DECISION_TREE_CLASSIFIER.ipynb
@@ -99,28 +113,28 @@ AI-ML-JOURNEY/
 │   │
 │   └── UNSUPERVISED ML/
 │       │
-│       ├── DATASETS/
-│       │   └── thyroid_dataset.csv
+│       ├── ANOMALY DETECTION/
+│       │   ├── DBSCAN.ipynb
+│       │   ├── ISOLATION_FOREST.ipynb
+│       │   └── LOF.ipynb
 │       │
 │       ├── CLUSTERING/
+│       │   ├── DBSCAN.ipynb
 │       │   ├── HIERARCHICAL_CLUSTERING.ipynb
 │       │   ├── KMEANS.ipynb
 │       │   └── KMEANS_IRIS_DATASET.ipynb
 │       │
-│       ├── DIMENSIONALITY REDUCTION/
-│       │   └── PCA.ipynb
+│       ├── DATASETS/
+│       │   └── thyroid_dataset.csv
 │       │
-│       └── ANOMALY DETECTION/
-│           ├── DBSCAN.ipynb
-│           ├── ISOLATION_FOREST.ipynb
-│           └── LOF.ipynb
+│       └── DIMENSIONALITY REDUCTION/
+│           └── PCA.ipynb
 │
 ├── .gitattributes
 ├── .gitignore
 ├── LICENSE
 └── README.md
 ```
-
 ---
 
 ## 🧭 Learning Areas
