@@ -20,14 +20,6 @@ AI-ML-JOURNEY/
 │   │   ├── data_collection.ipynb
 │   │   └── data_collection_HW.ipynb
 │   │
-│   ├── DATASETS/
-│   │   ├── employee_data.csv
-│   │   ├── employee_data.json
-│   │   ├── globalAirQuality.csv
-│   │   ├── raw_data.csv
-│   │   ├── sorted_data.csv
-│   │   └── store_data.json
-│   │
 │   ├── MATPLOTLIB/
 │   │   ├── matplotlib_tutorial_1.ipynb
 │   │   └── matplotlib_tutorial_2.ipynb
@@ -45,7 +37,6 @@ AI-ML-JOURNEY/
 │       └── seaborn_tutorial.ipynb
 │
 ├── DEEP LEARNING/
-│   │
 │   ├── ANN/
 │   │   ├── ANN_CLASSIFICATION.ipynb
 │   │   ├── ANN_REGRESSION.ipynb
@@ -53,20 +44,6 @@ AI-ML-JOURNEY/
 │   │
 │   ├── CNN/
 │   │   └── CNN_FOR_CIFAR10.ipynb
-│   │
-│   ├── DATASETS/
-│   │   ├── DateFruit_Dataset.csv
-│   │   ├── powerplant_data.csv
-│   │   └── CIFAR10_DATA/
-│   │       └── cifar-10-batches-py/
-│   │           ├── batches.meta
-│   │           ├── data_batch_1
-│   │           ├── data_batch_2
-│   │           ├── data_batch_3
-│   │           ├── data_batch_4
-│   │           ├── data_batch_5
-│   │           ├── readme.html
-│   │           └── test_batch
 │   │
 │   └── PYTORCH/
 │       └── NEURON.ipynb
@@ -85,12 +62,7 @@ AI-ML-JOURNEY/
 ├── GENERATIVE AI/
 │
 ├── MACHINE LEARNING/
-│   │
 │   ├── SUPERVISED ML/
-│   │   ├── DATASETS/
-│   │   │   ├── heart.csv
-│   │   │   └── insurance.csv
-│   │   │
 │   │   ├── SCRATCH IMPLEMENTATION/
 │   │   │   ├── LINEAR_REGRESSION_01.ipynb
 │   │   │   ├── LINEAR_REGRESSION_02.ipynb
@@ -112,7 +84,6 @@ AI-ML-JOURNEY/
 │   │   └── XGBOOST.ipynb
 │   │
 │   └── UNSUPERVISED ML/
-│       │
 │       ├── ANOMALY DETECTION/
 │       │   ├── DBSCAN.ipynb
 │       │   ├── ISOLATION_FOREST.ipynb
@@ -123,9 +94,6 @@ AI-ML-JOURNEY/
 │       │   ├── HIERARCHICAL_CLUSTERING.ipynb
 │       │   ├── KMEANS.ipynb
 │       │   └── KMEANS_IRIS_DATASET.ipynb
-│       │
-│       ├── DATASETS/
-│       │   └── thyroid_dataset.csv
 │       │
 │       └── DIMENSIONALITY REDUCTION/
 │           └── PCA.ipynb
@@ -255,3 +223,9 @@ This repository serves as a documented record of that journey.
 ---
 
 ⭐ Feel free to explore the repository and follow along with the journey.
+
+### Note on Datasets
+
+Dataset files are excluded from version control to keep the repository lightweight.
+
+To run the notebooks, download the required datasets and place them in their respective local `DATASETS` directories.
