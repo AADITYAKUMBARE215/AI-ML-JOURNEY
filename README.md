@@ -45,6 +45,9 @@ AI-ML-JOURNEY/
 │   ├── CNN/
 │   │   └── CNN_FOR_CIFAR10.ipynb
 │   │
+│   ├── RNN/
+│   │   └── RNN_FOR_SENTIMENT_ANALYSIS.ipynb
+│   │
 │   └── PYTORCH/
 │       └── NEURON.ipynb
 │
